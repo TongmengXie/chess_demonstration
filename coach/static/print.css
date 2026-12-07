@@ -1,0 +1,8 @@
+body { font: 16px Georgia, serif; color: #142823; }
+main { max-width: 800px; margin: auto; }
+section { margin-bottom: 25px; break-inside: avoid; }
+.diagram { border: 2px solid #344a42; display: grid; grid-template-columns: repeat(8,1fr); width: min(85vw,300px); aspect-ratio: 1; }
+.diagram span { display: grid; place-content: center; position: relative; border: 1px solid #999; font: 22px 'DejaVu Sans', serif; }
+.diagram small { position: absolute; left: 2px; top: 0; font: 7px system-ui, sans-serif; }
+.dark { background: #c9d4c9; print-color-adjust: exact; }
+@media print { section + section { break-before: page; } }

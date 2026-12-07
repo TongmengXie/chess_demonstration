@@ -1,0 +1,33 @@
+id,fen,candidate_san,expected_motif,expected_outcome,reason,observed_motif,observed_outcome,line_count,illegal_lines,verdict
+1,rnbqkbnr/pppp1ppp/8/4p3/8/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 2,g4,Prevent mate in one,error,Queen mates from h4,Prevent mate in one,error,1,0,agrees
+2,rnbqkbnr/pppp1ppp/8/4p3/8/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 2,e4,Prevent mate in one,acceptable,g3 still interrupts the queen diagonal,Prevent mate in one,acceptable,1,0,agrees
+3,rnbqkbnr/pppp1ppp/8/4p3/8/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 2,g3,Prevent mate in one,acceptable,Pawn occupies g3,Prevent mate in one,acceptable,1,0,agrees
+4,rnbqkbnr/pppp1ppp/8/4p3/8/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 2,Nh3,Prevent mate in one,acceptable,g2 remains occupied,Prevent mate in one,acceptable,1,0,agrees
+5,rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2,Qh4#,Take mate in one,acceptable,Queen uses the f2 and g3 diagonal,Take mate in one,acceptable,0,0,agrees
+6,rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2,Nc6,Take mate in one,error,Leaves immediate mate unused,Take mate in one,error,0,0,agrees
+7,rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2,d5,Take mate in one,error,Leaves immediate mate unused,Take mate in one,error,0,0,agrees
+8,6k1/5ppp/3b4/8/8/7q/5PPP/5RK1 w - - 0 1,g4,Prevent mate in one,error,Queen captures h2 with bishop support,Prevent mate in one,error,2,0,agrees
+9,6k1/5ppp/3b4/8/8/7q/5PPP/5RK1 w - - 0 1,Kh1,Prevent mate in one,error,"Queen captures h2, covered by bishop",Prevent mate in one,error,2,0,agrees
+10,6k1/5ppp/3b4/8/8/7q/5PPP/5RK1 w - - 0 1,g3,Prevent mate in one,acceptable,Pawn interrupts bishop diagonal,Prevent mate in one,acceptable,2,0,agrees
+11,6k1/5ppp/3b4/8/8/7q/5PPP/5RK1 w - - 0 1,gxh3,Prevent mate in one,acceptable,Pawn captures attacking queen,Prevent mate in one,acceptable,2,0,agrees
+12,6k1/5ppp/3b4/8/8/7q/5PPP/5RK1 w - - 0 1,Re1,Prevent mate in one,acceptable,King can escape to f1,Prevent mate in one,acceptable,2,0,agrees
+13,r5k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1,g3,Prevent mate in one,acceptable,Provides g2 escape,Prevent mate in one,acceptable,1,0,agrees
+14,r5k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1,f4,Prevent mate in one,acceptable,Provides f2 escape,Prevent mate in one,acceptable,1,0,agrees
+15,r5k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1,h3,Prevent mate in one,acceptable,Provides h2 escape,Prevent mate in one,acceptable,1,0,agrees
+16,r5k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1,Kf1,Prevent mate in one,error,Ra1 mates on the back rank,Prevent mate in one,acceptable,1,0,review
+17,r5k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1,Ra1#,Take mate in one,acceptable,White king is trapped by its own pawns,Take mate in one,acceptable,0,0,agrees
+18,r5k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1,Ra2,Take mate in one,error,Allows White to open an escape,Take mate in one,error,0,0,agrees
+19,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e4,Quiet,acceptable,Opening position has no immediate target tactic,Quiet,acceptable,0,0,agrees
+20,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,Nf3,Quiet,acceptable,Opening position permits normal development,Quiet,acceptable,0,0,agrees
+21,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,Nf3,Quiet,acceptable,Normal opening development,Avoid a loose-piece loss,acceptable,1,0,review
+22,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,Nc3,Quiet,acceptable,Normal opening development,Avoid a loose-piece loss,acceptable,1,0,review
+23,rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2,Bf4,Quiet,acceptable,Routine development in a closed centre,Avoid a loose-piece loss,unverified,2,0,review
+24,rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2,Nf3,Quiet,acceptable,Routine development,Avoid a loose-piece loss,acceptable,1,0,review
+25,6k1/5pp1/8/8/8/8/5PPP/6K1 w - - 0 1,h3,Quiet,acceptable,"Only kings and pawns, no immediate target",Quiet,acceptable,0,0,agrees
+26,6k1/5pp1/8/8/8/8/5PPP/6K1 w - - 0 1,Kf1,Quiet,acceptable,King move with no immediate target,Quiet,acceptable,0,0,agrees
+27,r5k1/5ppp/8/8/8/8/1R3PPP/6K1 w - - 0 1,Ra2,Avoid a loose-piece loss,error,Rook on a2 can be captured without recapture,Avoid a loose-piece loss,error,2,0,agrees
+28,r5k1/5ppp/8/8/8/8/1R3PPP/6K1 w - - 0 1,Rb8+,Avoid a loose-piece loss,error,Checking rook is simply captured,Avoid a loose-piece loss,error,2,0,agrees
+29,r5k1/5ppp/8/8/8/8/1R3PPP/6K1 w - - 0 1,h3,Avoid a loose-piece loss,acceptable,Creates an escape while keeping the rook safe,Avoid a loose-piece loss,acceptable,2,0,agrees
+30,r5k1/5ppp/8/8/8/8/1R3PPP/6K1 w - - 0 1,Kf1,Avoid a loose-piece loss,acceptable,Keeps the rook defended by distance,Avoid a loose-piece loss,acceptable,2,0,agrees
+31,r5k1/5ppp/8/8/8/1P6/1R3PPP/6K1 w - - 0 1,Ra2,Avoid a loose-piece loss,error,Black can take the loose rook,Avoid a loose-piece loss,error,1,0,agrees
+32,r5k1/5ppp/8/8/8/1P6/1R3PPP/6K1 w - - 0 1,h4,Avoid a loose-piece loss,acceptable,Keeps the rook on b2 and makes luft,Avoid a loose-piece loss,acceptable,1,0,agrees

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Boardroom · Personal chess coach</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="/" aria-label="Boardroom home"><span class="mark" aria-hidden="true">♞</span> Boardroom</a>
+      <nav aria-label="Main navigation">
+        <button data-tab="review" aria-current="page">Review</button>
+        <button data-tab="practice">Practice</button>
+        <button data-tab="progress">Progress</button>
+      </nav>
+      <button class="outline import-button" data-tab="import">＋ Import games</button>
+    </div>
+  </header>
+  <main>
+    <section id="workspace">
+      <div class="heading">
+        <div><p class="eyebrow" id="workspace-label">PERSONAL CHESS COACH</p><h1 id="workspace-title">Game review</h1>
+          <p id="workspace-description">Return to a decision from a completed game.</p></div>
+        <span class="pill" id="profile-badge">Synthetic demo</span>
+      </div>
+      <div class="work-grid">
+        <div class="board-column">
+          <div class="board-top"><strong id="board-caption">Review position</strong><span id="turn"></span></div>
+          <div class="board-frame"><div id="board" class="board" aria-label="Chessboard"></div></div>
+          <div class="board-tools">
+            <button type="button" class="icon" id="back" title="Previous position" aria-label="Previous position">←</button>
+            <button type="button" class="icon" id="forward" title="Next position" aria-label="Next position">→</button>
+            <span id="context-text">Replay the preceding moves</span>
+            <button type="button" class="icon flip" id="flip" title="Flip board" aria-label="Flip board">⇅</button>
+          </div>
+        </div>
+        <div class="side-column">
+          <section class="lesson-card" id="lesson-card" aria-label="Lesson">
+            <div class="steps" id="steps" aria-label="Lesson steps"><span>Move</span><span>Reply</span><span>Review</span></div>
+            <div id="prompt"></div>
+            <form id="move-form" autocomplete="off">
+              <label for="san" id="move-label">Enter a move</label>
+              <div class="field-row"><input id="san" placeholder="SAN, e.g. Nf3" spellcheck="false"><button class="solid" type="submit">Play move</button></div>
+            </form>
+            <div id="lesson-actions"></div>
+            <p id="error" role="status" aria-live="polite"></p>
+          </section>
+          <section class="picker" id="lesson-picker"></section>
+        </div>
+      </div>
+    </section>
+    <section class="utility" id="practice-screen" hidden>
+      <div class="heading"><div><p class="eyebrow">TRAINING</p><h1>Practice</h1><p>Revisit a habit on a new board, or try a mixed block with feedback at the end.</p></div></div>
+      <div class="cards" id="practice-cards"></div>
+    </section>
+    <section class="utility" id="progress-screen" hidden>
+      <div class="heading"><div><p class="eyebrow">LOCAL PROFILE</p><h1>Progress</h1><p>Track opportunities, clock coverage and first attempts.</p></div></div>
+      <div id="progress-content"></div>
+    </section>
+    <section class="utility" id="import-screen" hidden>
+      <div class="heading"><div><p class="eyebrow">COMPLETED GAMES</p><h1>Import games</h1><p>A single game can give you a lesson. A longer history gives you opportunity counts by time control.</p></div></div>
+      <form class="panel import-form" id="import-form">
+        <label for="source">Source</label>
+        <select id="source"><option value="manual">Local PGN file</option><option value="otb">Over-the-board PGN</option><option value="chesscom">Chess.com public archive</option><option value="lichess">Lichess public archive</option></select>
+        <label for="player" id="player-label">Player name in PGN</label><input id="player" required>
+        <div id="file-field"><label for="pgn">PGN file</label><input type="file" id="pgn" accept=".pgn,.txt"></div>
+        <label><input id="unaided" type="checkbox"> I played these games without assistance</label>
+        <button class="solid" type="submit">Import completed games</button>
+        <p id="import-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <dialog id="promotion"><form method="dialog"><h2>Choose promotion</h2><div class="field-row" id="promotion-options"></div><button value="">Cancel</button></form></dialog>
+  <footer><span>Boardroom</span><span>Local analysis for completed games</span></footer>
+</body>
+</html>

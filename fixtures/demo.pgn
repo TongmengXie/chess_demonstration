@@ -1,0 +1,10 @@
+[Event "Synthetic coaching fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "Learner"]
+[Black "Demo"]
+[Result "0-1"]
+[TimeControl "600+0"]
+
+1. f3 {[%clk 0:09:57]} e5 {[%clk 0:09:56]} 2. g4 {[%clk 0:09:52]} Qh4# {[%clk 0:09:52]} 0-1
